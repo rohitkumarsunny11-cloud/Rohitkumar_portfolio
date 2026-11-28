@@ -1,4 +1,4 @@
-```ts
+ts
 /**
  * ╔══════════════════════════════════════════════════════════════╗
  * ║  THE ONLY FILE YOU NEED TO EDIT FOR TEXT CONTENT             ║
@@ -205,4 +205,3 @@ export const CLIENT_STATS = [
 
 /* Derived – do not edit */
 export const WHATSAPP_URL = `https://wa.me/${SITE.phone}?text=${encodeURIComponent(SITE.whatsappMessage)}`;
-```
