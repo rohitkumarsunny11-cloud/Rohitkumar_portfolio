@@ -1,12 +1,4 @@
-ts
-/**
- * ╔══════════════════════════════════════════════════════════════╗
- * ║  THE ONLY FILE YOU NEED TO EDIT FOR TEXT CONTENT             ║
- * ║  (images live in /public – see README.md)                    ║
- * ╚══════════════════════════════════════════════════════════════╝
- */
 
-/* ───────────── 1. BASIC INFO ───────────── */
 export const SITE = {
   name: 'Rohit Kumar', // shown in navbar, footer, hero, about
   pageTitle: 'Rohit Kumar – AI / ML Engineer', // browser tab title
